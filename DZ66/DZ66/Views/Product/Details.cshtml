@@ -1,0 +1,12 @@
+@model DZ66.Models.Product
+
+<link asp-href-include="~/css/*.css" rel="stylesheet" />
+
+<h2>Product Details</h2>
+
+<p><b>Name:</b> @Model.Name</p>
+<p><b>Category:</b> @Model.Category</p>
+<p><b>Price:</b> @Model.Price</p>
+<p><b>Description:</b> @Model.Description</p>
+
+<a asp-controller="Product" asp-action="Index">Back</a>

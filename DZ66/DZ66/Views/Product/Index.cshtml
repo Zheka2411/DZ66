@@ -1,0 +1,28 @@
+@model List<DZ66.Models.Product>
+
+<link asp-href-include="~/css/*.css" rel="stylesheet" />
+<script asp-src-include="~/js/*.js"></script>
+
+<h2>Products</h2>
+
+<table border="1" cellpadding="5">
+<tr>
+    <th>Name</th>
+    <th>Category</th>
+    <th>Price</th>
+    <th></th>
+</tr>
+
+@foreach (var p in Model)
+{
+<tr>
+    <td>@p.Name</td>
+    <td>@p.Category</td>
+    <td>@p.Price</td>
+    <td>
+        <a asp-controller="Product" asp-action="Details" asp-route-id="@p.Id">View</a> |
+        <a asp-controller="Product" asp-action="Edit" asp-route-id="@p.Id">Edit</a>
+    </td>
+</tr>
+}
+</table>

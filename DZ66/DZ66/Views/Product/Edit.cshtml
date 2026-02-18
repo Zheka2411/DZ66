@@ -1,0 +1,37 @@
+@model DZ66.Models.Product
+
+<link asp-href-include="~/css/*.css" rel="stylesheet" />
+<script asp-src-include="~/js/*.js"></script>
+
+<h2>Edit Product</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input asp-for="Id" type="hidden" />
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Category</label>
+        <select asp-for="Category">
+            <option>Electronics</option>
+            <option>Clothes</option>
+            <option>Books</option>
+        </select>
+    </div>
+
+    <div>
+        <label>Price</label>
+        <input asp-for="Price" />
+    </div>
+
+    <div>
+        <label>Description</label>
+        <textarea asp-for="Description"></textarea>
+    </div>
+
+    <button type="submit">Save</button>
+</form>
